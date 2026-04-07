@@ -1,0 +1,27 @@
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+padding:20px;
+}
+
+.container{
+margin-bottom: 10px;
+background:white;
+padding:20px;
+border-radius:10px;
+width:800px;
+margin:auto;
+}
+
+button{
+padding:8px 15px;
+margin:5px;
+cursor:pointer;
+margin-bottom: 10px;
+}
+
+.result{
+margin-top:10px;
+font-weight:bold;
+}
